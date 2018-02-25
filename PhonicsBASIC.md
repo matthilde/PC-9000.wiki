@@ -20,14 +20,22 @@ pbasic hardware-boot
 
 ### PhonicsBASIC Reference
 
-```console-output-write <text>```
+```
+console-output-write <text>
+```
   = Write text (can't write up than 8 words)
-```console-output-typetxt <filename>```
+```
+console-output-typetxt <filename>
+```
   = Type the content of a file (see example code)
-```hardware-readdiskette [silent]```
+```
+hardware-readdiskette [silent]
+```
   = Read diskette
   = [silent] type this argument for remove the message "Loading Diskette..."
-```hardware-boot```
+```
+hardware-boot
+```
   = Boot the boot.bat file
 
 
