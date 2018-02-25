@@ -10,4 +10,6 @@ BaseBoot Menu is a little DOS made for debugging purposes.
 Pipe DOS is the most popular DOS for every PC-9XXX computers.
 J-DOS is the BETA Operating System designed for the Phonics J Series.
 
+## PipeDOS 3 under construction
+
 ** More coming soon **
