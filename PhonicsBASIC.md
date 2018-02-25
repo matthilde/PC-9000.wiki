@@ -8,13 +8,15 @@ PhonicsBASIC external can be downloaded here : _(coming soon)_
 
 ### PhonicsBASIC Sample Code
 
-```REM sample_bios.bat
+```
+REM sample_bios.bat
 pbasic console-output-typetxt bootscreen.txt
 pbasic console-output-write TestBIOS
 pbasic console-output-write Reading diskette...
 pbasic hardware-readdiskette silent
 pbasic console-output-write Booting boot.bat...
-pbasic hardware-boot```
+pbasic hardware-boot
+```
 
 ### PhonicsBASIC Reference
 
