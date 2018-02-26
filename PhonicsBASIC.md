@@ -38,6 +38,13 @@ hardware-boot
 ```
   = Boot the boot.bat file
 
+```
+console-output-asktorun <displayed name> <target file name>
+```
+  = Ask a file to be runned.
+  = <displayed name> Name of the program. Mustn't contain any space.
+  = <target file name> Name of the target file to be run.
+
 
 ***
 ### PhonicsBASIC Integration on the Development edition of PC-9000
