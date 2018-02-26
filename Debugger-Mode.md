@@ -26,4 +26,4 @@ If you want to know what's this tool, go check the Page about [how to install a 
 
 ### 3 - Install BBMenu
 
-The BaseBoot Menu (commonly called BBMenu) is a tiny Disk Operating System (DOS) made by Pipe Software Inc. for run batch addons. It's like a tiny Pipe DOS.
+The BaseBoot Menu (commonly called BBMenu) is a tiny Disk Operating System (DOS) made by Pipe Software Inc. for run batch addons. It's like a tiny Pipe DOS. For more informations about BaseBoot Menu, please see **The Pipe Wiki**
