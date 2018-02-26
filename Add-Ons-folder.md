@@ -67,6 +67,6 @@ if "%~1"=="loop" (
 ```
 
 ***
-###How do I install an addon?
+### How do I install an addon?
 
 Just put it inside the "addon" folder.
