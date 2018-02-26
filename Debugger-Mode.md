@@ -13,12 +13,13 @@ When you are in the menu. You get this
 
 There's 3 choices that will probably helps you.
 
-### 1 - Run Phonics Editor
+> ### 1 - Run Phonics Editor
 
-The Phonics Editor is an utility for make your own custom boot.bat
-With this utility, you can make a tiny OS for use it however you want. You can even add 95Basic commands.
+> The Phonics Editor is an utility for make your own custom boot.bat
+> With this utility, you can make a tiny OS for use it however you want. You can even add 95Basic commands.
 
-The actual version (available in the PreRelease of PC-9100) is Version 2.1
+> The actual version (available in the PreRelease of PC-9100) is Version 2.1 
+### _(infos to be updated)_
 
 ### 2 - Run DiskExtract
 
